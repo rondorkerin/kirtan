@@ -1,5 +1,7 @@
 # Kirtan
 
+**[Sing now](https://kirtan-eta.vercel.app)**
+
 Sing-along kirtan in the browser. A generated leader sings *Om Namah Shivaya*, you sing it back, and your voice is multiplied live into a chorus. Over about 5½ minutes it speeds up from 60 to 110 bpm while harmonium, drum, bass, hand cymbals, claps and more bass, tenor, alto and soprano voices join, then it slows to a close.
 
 Your microphone audio is processed on your device. It is never recorded or sent anywhere.
